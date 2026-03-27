@@ -230,11 +230,7 @@ Aplikasi akan berjalan di `http://localhost:8000`
 
 #### Admin
 - **Email**: admin@kasyntra.com
-- **Password**: password
-
-#### Kasir
-- **Email**: kasir@kasyntra.com
-- **Password**: password
+- **Password**: !admin123
 
 ### Fitur Admin
 - Dashboard dengan statistik lengkap
@@ -320,7 +316,7 @@ Kontribusi sangat diperbolehkan! Jika Anda ingin berkontribusi:
 
 **Roja Firmanda**
 - GitHub: [@rojafirmanda](https://github.com/rojafirmanda)
-- LinkedIn: [Roja Firmanda](https://linkedin.com/in/rojafirmanda)
+- LinkedIn: [Roja Firmanda](https://linkedin.com/in/roja-firmanda-80a2a23b1/)
 - Email: firmandaroja996@gmail.com
 
 ---
